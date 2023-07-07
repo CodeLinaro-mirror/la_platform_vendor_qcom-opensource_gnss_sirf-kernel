@@ -1,0 +1,5 @@
+#ifneq ($(TARGET_DISABLE_GNSSSIRF_DLKM),true)
+#ifeq ($(TARGET_BOARD_AUTO),true)
+PRODUCT_PACKAGES += gnss_sirf.ko
+#endif
+#endif # TARGET_DISABLE_GNSSSIRF_DLKM
